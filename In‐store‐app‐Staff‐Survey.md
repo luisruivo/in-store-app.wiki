@@ -18,7 +18,7 @@ Please take a few minutes to answer the following questions. Your responses will
 | 1. How do you currently help customers find product information? | Manual lookup in inventory | 15 |
 |                                                                  | Asking other staff | 10 |
 |                                                                  | Using existing store systems | 20 |
-|                                                                  | Other (please specify) | 5 (Ask customers to wait until stockroom check) |
+|                                                                  | Other (please specify) | 5 (Use JD website) |
 | 2. What challenges do you often face when assisting customers with product inquiries? | Difficulty finding product details quickly | 20 |
 |                                                                                       | Lack of detailed product knowledge | 10 |
 |                                                                                       | Trouble recommending similar/complementary products | 12 |
