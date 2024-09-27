@@ -61,7 +61,7 @@ Please take a few minutes to answer the following questions. Your responses will
 |                                                                               | Very important | 15 |
 |                                                                               | Somewhat important | 5 |
 |                                                                               | Not important | 0 |
-| 13. Would you prefer the app to show product information in a list format or in a detailed card format with images?  | Table format | 35 |
+| 13. Would you prefer the app to show product information in a table format or in a detailed card format with images?  | Table format | 35 |
 |                                                                                                                      | Card format | 15 |
 | 14. What color scheme or visual style would make the app easier to use during busy shifts?  | Light background with dark text | 25 |
 |                                                                                             | Dark background with light text | 15 |
